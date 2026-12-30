@@ -1,0 +1,7 @@
+{
+  "name": "Verdant Vision AI",
+  "description": "A professional landscaping design suite that leverages Gemini AI to transform property photos and generate new landscape concepts with expert knowledge of flora and materials.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
